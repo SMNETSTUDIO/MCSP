@@ -253,12 +253,14 @@ CI 在每次 push 时启动面板并跑完整冒烟;Docker 镜像由 Actions 构
 
 ---
 
-## 📈 项目增长 Project Growth
+## 📈 Star History
 
 <p align="center">
-  <a href="https://github.com/MacRimi/repo-growth">
-    <img src="assets/repo-growth.svg" alt="Project growth" width="900">
+  <a href="https://www.star-history.com/#SMNETSTUDIO/MCSP&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/image?repos=SMNETSTUDIO/MCSP&type=Date&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/image?repos=SMNETSTUDIO/MCSP&type=Date" />
+      <img alt="Star History Chart" src="https://api.star-history.com/image?repos=SMNETSTUDIO/MCSP&type=Date" />
+    </picture>
   </a>
 </p>
-
-*由 [repo-growth](https://github.com/MacRimi/repo-growth) 每日自动更新 / Updated daily by repo-growth.*
