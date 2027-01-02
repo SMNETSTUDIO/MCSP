@@ -18,7 +18,7 @@ from that process. No Java pre-install, no public IP required.
 
 [![CI](https://github.com/SMNETSTUDIO/MCSP/actions/workflows/ci.yml/badge.svg)](https://github.com/SMNETSTUDIO/MCSP/actions/workflows/ci.yml) [![Docker](https://github.com/SMNETSTUDIO/MCSP/actions/workflows/docker.yml/badge.svg)](https://github.com/SMNETSTUDIO/MCSP/actions/workflows/docker.yml) [![community](https://github.com/user-attachments/assets/653f2b6b-ee32-4f0f-abe0-1ba96e4bb473)](https://linux.do/) [![Telegram Group](https://img.shields.io/badge/Telegram-Group-blue?logo=telegram&style=flat)](https://t.me/smnet_group/107110)
 
-![style](https://img.shields.io/badge/style-pixel%20%2F%20liquid%20glass-blue) ![node](https://img.shields.io/badge/node-%E2%89%A518-brightgreen) ![java](https://img.shields.io/badge/java-21%2B-orange) ![license](https://img.shields.io/badge/license-Apache%202.0-blue)
+![style](https://img.shields.io/badge/style-pixel%20%2F%20liquid%20glass-blue) ![node](https://img.shields.io/badge/node-%E2%89%A518-brightgreen) ![java](https://img.shields.io/badge/java-21%2B-orange) ![license](https://img.shields.io/badge/license-Apache%202.0%20w%2F%20Commons%20Clause-blue)
 
 </div>
 
@@ -249,7 +249,11 @@ CI 在每次 push 时启动面板并跑完整冒烟;Docker 镜像由 Actions 构
 
 ## 📄 许可证 License
 
-[Apache-2.0](LICENSE)
+[Apache-2.0 with Commons Clause](LICENSE)
+
+**禁止商用与转卖**：仅允许个人/非商业使用；不得以任何形式收取费用、提供付费托管/咨询服务，或将本代码用于商业产品转售。商业授权请联系 [smnetstudio@duck.com](mailto:smnetstudio@duck.com)。详见 [LICENSE](LICENSE)。
+
+**No commercial use / no resale**: personal & non-commercial use only. You may not charge fees, offer paid hosting/support, or resell the code in commercial products without commercial authorization ([smnetstudio@duck.com](mailto:smnetstudio@duck.com)). See [LICENSE](LICENSE).
 
 ---
 

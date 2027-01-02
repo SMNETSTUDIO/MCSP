@@ -19,7 +19,7 @@
     "dashboard",
     "liquid-glass"
   ],
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@fontsource/fusion-pixel-12px-proportional-sc": "^5.3.0",
     "express": "^4.19.2"
